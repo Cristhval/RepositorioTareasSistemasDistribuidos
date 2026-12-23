@@ -18,8 +18,8 @@ Repositorio personal con los trabajos práctico-experimentales (APE) de las unid
 | [06](APE06/) | Microservicios con RabbitMQ y Spring Boot | Código e infraestructura |
 | [07](APE07/) | Análisis comparativo de algoritmos de sincronización | Investigación teórica; pendiente incorporar informe |
 | [08](APE08/) | Sincronización de relojes | Código, capturas y resultados |
-| [09](APE09/) | Exclusión mutua distribuida | Código original localizado en Kubuntu; pendiente subir |
-| [10](APE10/) | Elección de coordinador — Bully | Código original localizado en Kubuntu; pendiente subir |
+| [09](APE09/) | Exclusión mutua distribuida | Código y experimento de inanición; pruebas ejecutadas |
+| [10](APE10/) | Elección de coordinador — Bully | Código e instrucciones de ejecución |
 | [11](APE11/) | Tolerancia a fallas bizantinas | Código y experimentos |
 
 ## Cómo utilizar el repositorio
