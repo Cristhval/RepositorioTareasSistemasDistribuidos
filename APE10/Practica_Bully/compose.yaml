@@ -1,0 +1,8 @@
+services:
+  bully:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: practica-bully:1.0
+    container_name: algoritmo-bully
+    restart: "no"
