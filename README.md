@@ -12,7 +12,7 @@ Repositorio personal con los trabajos práctico-experimentales (APE) de las unid
 |---|---|---|
 | [01](APE01/) | Actividad documental | PDF disponible |
 | [02](APE02/) | Cliente-servidor y archivos compartidos | Código e informe |
-| [03](APE03/) | Sincronización y concurrencia | Tres proyectos e informe; faltan integrar cajero y centro de impresión |
+| [03](APE03/) | Sincronización y concurrencia | Cinco ejercicios localizados (tres locales y dos enlaces directos) e informe |
 | [04](APE04/) | Comunicación entre procesos y distribución de tareas | Código; requiere configurar red/IA |
 | [05](APE05/) | Mensajería MQTT y RabbitMQ | Código e infraestructura |
 | [06](APE06/) | Microservicios con RabbitMQ y Spring Boot | Código e infraestructura |
