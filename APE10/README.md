@@ -35,4 +35,15 @@ En las tres pruebas, P2 detecta la falla del coordinador inicial (el proceso de 
 | 10 | P10 | P9 |
 | 15 | P15 | P14 |
 
-La consola muestra el estado de los procesos, mensajes intercambiados, nuevo coordinador, total de mensajes y tiempo de convergencia en milisegundos. El tiempo varía según el equipo y la ejecución. Los resultados esperados se corresponden con el código publicado y el informe; falta repetir la compilación y ejecución tras la integración.
+La consola muestra el estado de los procesos, mensajes intercambiados, nuevo coordinador, total de mensajes y tiempo de convergencia en milisegundos. El tiempo varía según el equipo y la ejecución. 
+
+### Resultados de la comprobación en Kubuntu
+El estudiante compiló y ejecutó las tres pruebas desde el repositorio integrado con los comandos anteriores. Los resultados observados fueron:
+
+| Procesos | Coordinador elegido | Total de mensajes | Tiempo de convergencia |
+|---|---|---:|---:|
+| 5 | P4 | 12 | 8,102 ms |
+| 10 | P9 | 72 | 3,412 ms |
+| 15 | P14 | 182 | 4,603 ms |
+
+En las tres configuraciones se eligió correctamente al proceso activo de mayor identificador y el coordinador anterior quedó inactivo. Las mediciones corresponden a una ejecución, no a promedios; los tiempos pueden variar.
