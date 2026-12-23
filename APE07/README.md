@@ -1,3 +1,18 @@
-# APE 07
+# APE 07 — Análisis comparativo de algoritmos de sincronización
 
-Pendiente localizar la guía, informe y/o código de esta práctica. No se declara completada.
+## Objetivo
+Analizar de manera teórica los mecanismos de sincronización en sistemas concurrentes y distribuidos, comparando sus características, ventajas, limitaciones y aplicaciones.
+
+## Contenido de la práctica
+- Concurrencia, sección crítica, exclusión mutua, espera activa e interbloqueo.
+- Algoritmos de Peterson y Dekker.
+- Semáforos, mutex, monitores y spinlocks.
+- Algoritmos distribuidos de Lamport y Ricart–Agrawala.
+- Comparación por número de procesos, complejidad, consumo de CPU, escalabilidad y facilidad de implementación.
+- Interpretación según sistemas multicore, distribuidos y de tiempo real.
+
+## Tipo de actividad
+Investigación documental y defensa en clase; la guía no exige entregar un programa ejecutable.
+
+## Estado
+Se identificó la guía oficial de la práctica. Pendiente incorporar el informe de investigación resuelto; este README describe el alcance solicitado, no sustituye dicho informe.
