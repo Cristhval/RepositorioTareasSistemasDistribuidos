@@ -14,5 +14,11 @@ Analizar de manera teórica los mecanismos de sincronización en sistemas concur
 ## Tipo de actividad
 Investigación documental y defensa en clase; la guía no exige entregar un programa ejecutable.
 
+## Informe
+
+[Consultar el informe completo (PDF)](APE07_Cristhian_Valverde_Distribuidoss.pdf).
+
+El informe incluye el desarrollo de los algoritmos y mecanismos, tablas comparativas, análisis de resultados teóricos, preguntas de control, conclusiones, recomendaciones y referencias bibliográficas.
+
 ## Estado
-Se identificó la guía oficial de la práctica. Pendiente incorporar el informe de investigación resuelto; este README describe el alcance solicitado, no sustituye dicho informe.
+Informe de investigación incorporado al repositorio. La actividad es documental; no requiere ejecutar código.
