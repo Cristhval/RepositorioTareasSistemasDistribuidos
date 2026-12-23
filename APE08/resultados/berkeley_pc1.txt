@@ -1,0 +1,39 @@
+PC1 - Coordinador de Berkeley
+Desfase inicial: 60 segundos
+=======================================================
+Nodo: PC2
+RTT: 0.368595 ms
+Diferencia con PC1: 240.000012 s
+-------------------------------------------------------
+Nodo: PC3
+RTT: 0.526428 ms
+Diferencia con PC1: -359.999928 s
+-------------------------------------------------------
+Nodo: PC4
+RTT: 0.542164 ms
+Diferencia con PC1: 60.000059 s
+-------------------------------------------------------
+Nodo: PC5
+RTT: 0.405312 ms
+Diferencia con PC1: -119.999959 s
+-------------------------------------------------------
+Promedio de diferencias: -35.999963 s
+Desfase final de PC1: 24.000037 s
+=======================================================
+Nodo: PC2
+Ajuste enviado: -275.999975 s
+Desfase final: 24.000025 s
+-------------------------------------------------------
+Nodo: PC3
+Ajuste enviado: 323.999965 s
+Desfase final: 23.999965 s
+-------------------------------------------------------
+Nodo: PC4
+Ajuste enviado: -96.000022 s
+Desfase final: 23.999978 s
+-------------------------------------------------------
+Nodo: PC5
+Ajuste enviado: 83.999996 s
+Desfase final: 23.999996 s
+-------------------------------------------------------
+Sincronizacion Berkeley completada.

@@ -1,0 +1,60 @@
+name: ape08
+
+x-nodo: &nodo
+  build: .
+  image: ape08-python:local
+  volumes:
+    - .:/app
+  command: ["sleep", "infinity"]
+
+services:
+  pc1:
+    <<: *nodo
+    container_name: ape08-pc1
+    hostname: pc1
+    networks:
+      red_ape08:
+        ipv4_address: 192.168.1.10
+
+  pc2:
+    <<: *nodo
+    container_name: ape08-pc2
+    hostname: pc2
+    networks:
+      red_ape08:
+        ipv4_address: 192.168.1.11
+
+  pc3:
+    <<: *nodo
+    container_name: ape08-pc3
+    hostname: pc3
+    networks:
+      red_ape08:
+        ipv4_address: 192.168.1.12
+
+  pc4:
+    <<: *nodo
+    container_name: ape08-pc4
+    hostname: pc4
+    networks:
+      red_ape08:
+        ipv4_address: 192.168.1.13
+
+  pc5:
+    <<: *nodo
+    container_name: ape08-pc5
+    hostname: pc5
+    networks:
+      red_ape08:
+        ipv4_address: 192.168.1.14
+
+networks:
+  red_ape08:
+    name: red_ape08
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.name: br-ape08
+    ipam:
+      config:
+        - subnet: 192.168.1.0/24
+          gateway: 192.168.1.1

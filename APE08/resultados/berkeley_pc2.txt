@@ -1,0 +1,9 @@
+PC2 - Esperando al coordinador
+Desfase inicial: 300 segundos
+==================================================
+Nodo: PC2
+Hora inicial: 15:53:36.692817 UTC
+Ajuste recibido: -275.999975 segundos
+Hora final: 15:49:00.695742 UTC
+Desfase final: 24.000025 segundos
+==================================================

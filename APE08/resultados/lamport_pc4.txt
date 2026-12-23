@@ -1,0 +1,33 @@
+PC4 - Reloj logico de Lamport
+Reloj inicial: 0
+==================================================
+[RECEPCION] PC1 -> PC4
+Mensaje: Mensaje 3 de PC1
+max(0, 3) + 1 = 4
+--------------------------------------------------
+[RECEPCION] PC2 -> PC4
+Mensaje: Mensaje 2 de PC2
+max(4, 4) + 1 = 5
+--------------------------------------------------
+[RECEPCION] PC3 -> PC4
+Mensaje: Mensaje 1 de PC3
+max(5, 5) + 1 = 6
+--------------------------------------------------
+[ENVIO] PC4 -> PC5
+Mensaje: Mensaje 1 de PC4
+Reloj: 6 + 1 = 7
+--------------------------------------------------
+[ENVIO] PC4 -> PC1
+Mensaje: Mensaje 2 de PC4
+Reloj: 7 + 1 = 8
+--------------------------------------------------
+[ENVIO] PC4 -> PC2
+Mensaje: Mensaje 3 de PC4
+Reloj: 8 + 1 = 9
+--------------------------------------------------
+==================================================
+NODO: PC4
+Mensajes enviados: 3
+Mensajes recibidos: 3
+Reloj logico final: 9
+==================================================

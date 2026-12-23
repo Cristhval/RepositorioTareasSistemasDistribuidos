@@ -1,0 +1,9 @@
+PC4 - Esperando al coordinador
+Desfase inicial: 120 segundos
+==================================================
+Nodo: PC4
+Hora inicial: 15:50:36.694490 UTC
+Ajuste recibido: -96.000022 segundos
+Hora final: 15:49:00.697450 UTC
+Desfase final: 23.999978 segundos
+==================================================

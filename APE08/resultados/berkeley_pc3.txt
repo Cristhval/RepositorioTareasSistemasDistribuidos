@@ -1,0 +1,9 @@
+PC3 - Esperando al coordinador
+Desfase inicial: -300 segundos
+==================================================
+Nodo: PC3
+Hora inicial: 15:43:36.693642 UTC
+Ajuste recibido: 323.999965 segundos
+Hora final: 15:49:00.696617 UTC
+Desfase final: 23.999965 segundos
+==================================================

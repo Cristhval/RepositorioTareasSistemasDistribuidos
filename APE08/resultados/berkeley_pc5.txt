@@ -1,0 +1,9 @@
+PC5 - Esperando al coordinador
+Desfase inicial: -60 segundos
+==================================================
+Nodo: PC5
+Hora inicial: 15:47:36.695266 UTC
+Ajuste recibido: 83.999996 segundos
+Hora final: 15:49:00.698368 UTC
+Desfase final: 23.999996 segundos
+==================================================
